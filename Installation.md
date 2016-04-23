@@ -1,4 +1,4 @@
-This section is a tutorial for installing DBToaster local operators in the Squall project. It assumes that Squall is already in place. If not, please install it as explained [here](https://github.com/epfldata/squall/wiki/Quick-Start:-Local-Mode). Here are the steps:
+This section is a tutorial for installing DBToaster local operators in the Squall project. It assumes that Squall is already in place. If not, please install it as explained [here](https://github.com/epfldata/squall/wiki/Quick-Start:-Local-Mode). Here are the steps for installing DBToaster:
 
 1. In method `QueryBuilder.createTopology(SquallContext context)`, just before the return statement, invoke `QueryBuilderDBToaster.createDBToasterTopology(queryPlan, context, conf);` .
 
